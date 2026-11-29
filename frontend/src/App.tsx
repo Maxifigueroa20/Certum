@@ -1,5 +1,6 @@
 import { Navigate, Route, Routes, useNavigate } from "react-router";
 import { LazyMotion, MotionConfig, domAnimation } from "motion/react";
+import { Analytics } from "@vercel/analytics/react";
 import { Toaster } from "sonner";
 import { AppFooter } from "./components/AppFooter";
 import { AppNavbar } from "./components/AppNavbar";
@@ -75,6 +76,7 @@ export function App() {
         closeButton
         toastOptions={{ className: "certum-toast" }}
       />
+      <Analytics />
         </div>
       </MotionConfig>
     </LazyMotion>
