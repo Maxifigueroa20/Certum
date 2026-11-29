@@ -15,6 +15,8 @@ Certum is an open-source credentialing platform built natively on the **Solana A
 
 Built for the **Dev3pack Global Hackathon**.
 
+[Live App](https://certum-attest.vercel.app) · [Public Verifier](https://certum-attest.vercel.app/verify) · [Issuance Console](https://certum-attest.vercel.app/issue)
+
 </div>
 
 ## The problem
